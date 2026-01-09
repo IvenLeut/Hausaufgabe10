@@ -51,8 +51,8 @@ public class Spielstein {
 	
 	public void go(int n) {
 		for (int i = 0; i < n; i++) {
+			if (brett.getBrett()[currentRow][currentCol].isBoese()) continue;
 			if (movesOut()) continue;
-			if (!brett.getBrett()[currentRow][currentCol].isBoese()) continue;
 			else {
 				if (brett.getBrett()[currentRow][currentCol].getDirection() == 'U') currentRow --; 
 				if (brett.getBrett()[currentRow][currentCol].getDirection() == 'D') currentRow ++; 
